@@ -1,0 +1,702 @@
+{
+  "name": "Zach Kuebler",
+  "job_title": "Social Graphic Designer",
+  "tagline": "I’m a graphic designer from Minnesota, and most of my freelance work is in sports. I create social graphics, templates, logos and more in Photoshop and Illustrator. I designed templates that Heismans and GOAT Farm Network use for their feeds. I also help source daily content for Heismans, and I own and operate QuarterbacksLife on Instagram.",
+  "description": "Sports social graphics, templates, carousels and YouTube thumbnails by Zach Kuebler.",
+  "share_image": "/media/drafted-kinchens.jpg",
+  "contact_heading": "Let’s talk",
+  "email": "zachtkueb@gmail.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/zachary-kuebler"
+    }
+  ],
+  "sections": [
+    {
+      "title": "@Heismans",
+      "menu": "Heismans",
+      "role": "Social media designer and content programmer, 2024 to present",
+      "intro": "@Heismans is a football media brand. I designed the Photoshop template behind its feed, built to fit any photo or headline and get posts out fast. I also help source its daily content.",
+      "dark": false,
+      "hidden": false,
+      "stats": [
+        {
+          "number": "950K+",
+          "label": "combined followers"
+        },
+        {
+          "number": "650K+",
+          "label": "likes on the five posts below"
+        },
+        {
+          "number": "850K+",
+          "label": "likes on 54 paid campaign posts"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "strip",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/heismans-coaches.jpg",
+              "title": "283K likes",
+              "caption": "",
+              "alt": "Heismans post: Coaches before NFL apparel agreements"
+            },
+            {
+              "image": "/media/heismans-110-lbs.jpg",
+              "title": "115K likes",
+              "caption": "",
+              "alt": "Heismans post: 110 LBS"
+            },
+            {
+              "image": "/media/heismans-mph.jpg",
+              "title": "93K likes",
+              "caption": "",
+              "alt": "Heismans post: 61.98 MPH"
+            },
+            {
+              "image": "/media/heismans-crazy-rep.jpg",
+              "title": "87K likes",
+              "caption": "",
+              "alt": "Heismans post: Crazy Rep"
+            },
+            {
+              "image": "/media/heismans-trending.jpg",
+              "title": "69K likes",
+              "caption": "",
+              "alt": "Heismans post: Trending"
+            }
+          ]
+        },
+        {
+          "type": "feature",
+          "heading": "One file, any story",
+          "text": "Photos sit in smart objects, so a new image drops in without touching the layout. Sharpening and color are editable filters. The fonts, gradient, logo and image sizes are already set, so all that changes is the photo and the headline.",
+          "note": "Template design by me. Posts are built on it by the @Heismans team.",
+          "image_side": "right",
+          "images": [
+            {
+              "image": "/media/template-canvas.jpg",
+              "title": "The template",
+              "caption": "",
+              "alt": "Blank Heismans Photoshop template with placeholder text"
+            },
+            {
+              "image": "/media/template-layers.jpg",
+              "title": "The layers",
+              "caption": "",
+              "alt": "Photoshop layers panel with smart objects, gradients and smart filters"
+            }
+          ]
+        },
+        {
+          "type": "feature",
+          "heading": "From the feed to a hat",
+          "text": "One of the hats I designed for the brand, using the same heavy type and yellow as the feed.",
+          "note": "",
+          "image_side": "left",
+          "images": [
+            {
+              "image": "/media/heismans-hat.jpg",
+              "title": "",
+              "caption": "",
+              "alt": "Cream and black Heismans hat reading Eat. Sleep. Football."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Drafted",
+      "menu": "Drafted",
+      "role": "YouTube thumbnails for GOAT Farm Network, 2024",
+      "intro": "A series on NFL Draft picks. The title stays locked while the color shifts to each player’s new team, so every episode looks different but clearly belongs. Five of these episodes have 147K+ YouTube views combined.",
+      "dark": true,
+      "hidden": false,
+      "stats": [],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid3",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/drafted-kinchens.jpg",
+              "title": "Kam Kinchens",
+              "caption": "",
+              "alt": "Drafted thumbnail: Kam Kinchens"
+            },
+            {
+              "image": "/media/drafted-hall.jpg",
+              "title": "Mike Hall",
+              "caption": "",
+              "alt": "Drafted thumbnail: Mike Hall"
+            },
+            {
+              "image": "/media/drafted-theo.jpg",
+              "title": "Theo Johnson",
+              "caption": "",
+              "alt": "Drafted thumbnail: Theo Johnson"
+            },
+            {
+              "image": "/media/drafted-fuaga.jpg",
+              "title": "Taliese Fuaga",
+              "caption": "",
+              "alt": "Drafted thumbnail: Taliese Fuaga"
+            },
+            {
+              "image": "/media/drafted-jpj.jpg",
+              "title": "Jackson Powers-Johnson",
+              "caption": "",
+              "alt": "Drafted thumbnail: Jackson Powers-Johnson"
+            },
+            {
+              "image": "/media/drafted-kingsley.jpg",
+              "title": "Kingsley Suamataia",
+              "caption": "",
+              "alt": "Drafted thumbnail: Kingsley Suamataia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Social templates",
+      "menu": "Templates",
+      "role": "Athletes First, GOAT Farm Network and B/R Gaming",
+      "intro": "Templates I designed for Athletes First, GOAT Farm Network and B/R Gaming. Each one is built for a different kind of post, from headlines and stats to tweets, throwbacks and contract news.",
+      "dark": false,
+      "hidden": false,
+      "stats": [],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid3",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/goat-purdy.jpg",
+              "title": "Headline",
+              "caption": "GOAT Farm Network, 900K+ views on this post",
+              "alt": "GOAT Farm Network post: Brock Purdy tells the truth about how NFL QBs can’t see over the offensive line"
+            },
+            {
+              "image": "/media/a1-mahomes.jpg",
+              "title": "Player stats",
+              "caption": "Athletes First",
+              "alt": "Athletes First stat graphic: Patrick Mahomes, Super Bowl MVP"
+            },
+            {
+              "image": "/media/a1-zion-tacko.jpg",
+              "title": "On This Day",
+              "caption": "Athletes First",
+              "alt": "Athletes First On This Day graphic: Zion Williamson and Tacko Fall"
+            },
+            {
+              "image": "/media/a1-sack-summit.jpg",
+              "title": "Tweet overlay",
+              "caption": "Athletes First",
+              "alt": "Athletes First graphic with an NFL tweet about the 2024 Sack Summit"
+            },
+            {
+              "image": "/media/goat-holiday.jpg",
+              "title": "Contract news",
+              "caption": "GOAT Farm Network",
+              "alt": "GOAT Farm Network graphic: Jrue Holiday, $135M extension with the Celtics"
+            },
+            {
+              "image": "/media/br-gaming.jpg",
+              "title": "Gaming story",
+              "caption": "B/R Gaming",
+              "alt": "B/R Gaming social template with gameplay and player cutout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "@QuarterbacksLife",
+      "menu": "QuarterbacksLife",
+      "role": "Owner and manager, 2025 to present",
+      "intro": "A quarterback-only page covering stats, news and trending stories across the NFL and college football. I run it myself, from finding the story to formatting and publishing each post.",
+      "dark": true,
+      "hidden": false,
+      "stats": [
+        {
+          "number": "55K+",
+          "label": "combined followers"
+        },
+        {
+          "number": "11.5M",
+          "label": "Instagram views in three months"
+        },
+        {
+          "number": "3.1M",
+          "label": "views on one carousel"
+        },
+        {
+          "number": "15K+",
+          "label": "average likes per organic post in December"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid3",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/qb-taysom-1.jpg",
+              "title": "Taysom Hill carousel",
+              "caption": "3.1M views, 64K likes",
+              "alt": "Taysom Hill carousel first slide"
+            },
+            {
+              "image": "/media/qb-taysom-2.jpg",
+              "title": "Second slide",
+              "caption": "A stat and a debate in one frame",
+              "alt": "Taysom Hill carousel second slide"
+            },
+            {
+              "image": "/media/qb-baker.jpg",
+              "title": "Baker Mayfield reel",
+              "caption": "128K likes, 825K views",
+              "alt": "Baker Mayfield reel cover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sports graphics",
+      "menu": "Sports graphics",
+      "role": "Client work, concepts and personal projects",
+      "intro": "News posts, game day graphics, posters and logos.",
+      "dark": false,
+      "hidden": false,
+      "stats": [],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "row",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/albon.jpg",
+              "title": "Alex Albon",
+              "caption": "Personal project",
+              "alt": "Alex Albon poster"
+            },
+            {
+              "image": "/media/f1-calendar.jpg",
+              "title": "Car launch dates",
+              "caption": "@FormulaDebrief",
+              "alt": "2023 Formula One car launch calendar"
+            },
+            {
+              "image": "/media/week-2.jpg",
+              "title": "Chargers Week 2",
+              "caption": "Personal project",
+              "alt": "Chargers at Chiefs Week 2 graphic"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "row",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/trade-alert.jpg",
+              "title": "Trade Alert",
+              "caption": "Concept for GOAT Farm Network",
+              "alt": "Trade Alert post: Brian Burns to the New York Giants"
+            },
+            {
+              "image": "/media/mpls.jpg",
+              "title": "MPLS",
+              "caption": "Personal project",
+              "alt": "Poster of Minneapolis athletes"
+            },
+            {
+              "image": "/media/f1-champion.jpg",
+              "title": "World Champion",
+              "caption": "@FormulaDebrief, an F1 page I founded",
+              "alt": "Max Verstappen 2021 World Champion post"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "row",
+          "outline": true,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/gophers.jpg",
+              "title": "Minnesota Gophers",
+              "caption": "Maroon Shirt Contest winner, 2021",
+              "alt": "Maroon Minnesota Gophers shirt with retro striped lettering"
+            },
+            {
+              "image": "/media/ndsu.jpg",
+              "title": "AlleyCats",
+              "caption": "Logo for the NDSU football defensive line",
+              "alt": "Green and yellow big cat logo"
+            },
+            {
+              "image": "/media/wahl.jpg",
+              "title": "T-Wahl",
+              "caption": "Shirt graphic for Tyler Wahl",
+              "alt": "Tyler Wahl shirt graphic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Home Soil Co.",
+      "menu": "Home Soil Co.",
+      "role": "Logos and brand identity",
+      "intro": "Home Soil Co. is a patriotic clothing brand that hasn’t released any products yet. I designed all of its branding, including the logos, the icons and this brand deck.",
+      "dark": true,
+      "hidden": false,
+      "stats": [],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "full",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/homesoil-cover.jpg",
+              "title": "Brand deck cover",
+              "caption": "",
+              "alt": "Home Soil Co. logo beside an American flag on a rocky peak at sunset"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid2",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/homesoil-logos.jpg",
+              "title": "Logo system",
+              "caption": "Primary logo, HS monogram and five supporting marks",
+              "alt": "Home Soil Co. primary logo, HS monogram and supporting marks"
+            },
+            {
+              "image": "/media/homesoil-mark.jpg",
+              "title": "Behind the mark",
+              "caption": "What the H, the S and the star stand for",
+              "alt": "HS monogram with notes on what the H, S and star represent"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid3",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/homesoil-story.jpg",
+              "title": "Brand story",
+              "caption": "Headline type and photo treatment",
+              "alt": "Slide reading: It’s time we celebrate being American"
+            },
+            {
+              "image": "/media/homesoil-pillars.jpg",
+              "title": "Brand pillars",
+              "caption": "An icon for each value",
+              "alt": "Icons for America, Home, Heritage and Community"
+            },
+            {
+              "image": "/media/homesoil-customer.jpg",
+              "title": "Target customer",
+              "caption": "Hat and shirt mockup",
+              "alt": "Customer slide with a Home Soil Co. hat and shirt mockup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kids Quest",
+      "menu": "Kids Quest",
+      "role": "In-house graphic designer and marketing coordinator, 2021 to present",
+      "intro": "My day job. I’m one of two designers on a three-person marketing team, making promotions, mailers, newsletters and posters every month for 33 Kids Quest and Cyber Quest centers across 18 locations.",
+      "dark": false,
+      "hidden": false,
+      "stats": [],
+      "blocks": [
+        {
+          "type": "gallery",
+          "heading": "Concessions campaign",
+          "layout": "full",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-pizza.jpg",
+              "title": "Pizza",
+              "caption": "",
+              "alt": "Cyber Quest cheesy pizza ad"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid2",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-wings.jpg",
+              "title": "Wings",
+              "caption": "",
+              "alt": "Cyber Quest chicken wings ad"
+            },
+            {
+              "image": "/media/kq-tenders.jpg",
+              "title": "Tenders",
+              "caption": "",
+              "alt": "Cyber Quest chicken tenders ad"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "grid4",
+          "outline": false,
+          "tile_title": "Monthly themes",
+          "tile_text": "A new character and title for each one, all drawn as one set.",
+          "images": [
+            {
+              "image": "/media/kq-wizardry.jpg",
+              "title": "World of Wizardry",
+              "caption": "",
+              "alt": "Kids Quest theme art: World of Wizardry"
+            },
+            {
+              "image": "/media/kq-woodland.jpg",
+              "title": "Woodland Wonders",
+              "caption": "",
+              "alt": "Kids Quest theme art: Woodland Wonders"
+            },
+            {
+              "image": "/media/kq-high-sea.jpg",
+              "title": "High Sea Hijinks",
+              "caption": "",
+              "alt": "Kids Quest theme art: High Sea Hijinks"
+            },
+            {
+              "image": "/media/kq-jamboree.jpg",
+              "title": "Jammin’ Jamboree",
+              "caption": "",
+              "alt": "Kids Quest theme art: Jammin’ Jamboree"
+            },
+            {
+              "image": "/media/kq-hero.jpg",
+              "title": "Hero Havoc",
+              "caption": "",
+              "alt": "Kids Quest theme art: Hero Havoc"
+            },
+            {
+              "image": "/media/kq-field-day.jpg",
+              "title": "Field Day Frenzy",
+              "caption": "",
+              "alt": "Kids Quest theme art: Field Day Frenzy"
+            },
+            {
+              "image": "/media/kq-color.jpg",
+              "title": "Color Craze",
+              "caption": "",
+              "alt": "Kids Quest theme art: Color Craze"
+            },
+            {
+              "image": "/media/kq-sweet.jpg",
+              "title": "Sweet Tooth Spectacular",
+              "caption": "",
+              "alt": "Kids Quest theme art: Sweet Tooth Spectacular"
+            },
+            {
+              "image": "/media/kq-luau.jpg",
+              "title": "Luau Lagoon",
+              "caption": "",
+              "alt": "Kids Quest theme art: Luau Lagoon"
+            },
+            {
+              "image": "/media/kq-boo.jpg",
+              "title": "Boo Bash",
+              "caption": "",
+              "alt": "Kids Quest theme art: Boo Bash"
+            },
+            {
+              "image": "/media/kq-candy-cane.jpg",
+              "title": "Candy Cane Carnival",
+              "caption": "",
+              "alt": "Kids Quest theme art: Candy Cane Carnival"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "Promotions",
+          "layout": "row",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-buzzer.jpg",
+              "title": "Buzzer Beater Battle",
+              "caption": "Tournament logo",
+              "alt": "Kids Quest promotion: Buzzer Beater Battle"
+            },
+            {
+              "image": "/media/kq-triathlon.jpg",
+              "title": "Ticket Triathlon",
+              "caption": "Arcade competition",
+              "alt": "Kids Quest promotion: Ticket Triathlon"
+            },
+            {
+              "image": "/media/kq-pixel.jpg",
+              "title": "Pixel Power",
+              "caption": "Raffle",
+              "alt": "Kids Quest promotion: Pixel Power"
+            },
+            {
+              "image": "/media/kq-sugar.jpg",
+              "title": "Sugar Rush Showdown",
+              "caption": "Scavenger hunt",
+              "alt": "Kids Quest promotion: Sugar Rush Showdown"
+            },
+            {
+              "image": "/media/kq-soundwave.jpg",
+              "title": "Soundwave",
+              "caption": "Sweepstakes",
+              "alt": "Kids Quest promotion: Soundwave"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "row",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-quest-pass.jpg",
+              "title": "Quest Pass",
+              "caption": "Unlimited play promotion",
+              "alt": "Cyber Quest unlimited play Quest Pass promotion"
+            },
+            {
+              "image": "/media/kq-quest-cash.jpg",
+              "title": "Quest Cash",
+              "caption": "Savings promotion",
+              "alt": "Kids Quest promotion: Quest Cash"
+            },
+            {
+              "image": "/media/kq-free-play.jpg",
+              "title": "Field Day Free Play",
+              "caption": "Gift card offer",
+              "alt": "Kids Quest promotion: Field Day Free Play"
+            },
+            {
+              "image": "/media/kq-ten-years.jpg",
+              "title": "10 Sweet Years",
+              "caption": "Location anniversary",
+              "alt": "Kids Quest promotion: 10 Sweet Years"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "Print and signage",
+          "layout": "flyers",
+          "outline": true,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-map.jpg",
+              "title": "Play Time for Kids",
+              "caption": "Print ad with location map",
+              "alt": "Black and white Kids Quest print ad with a location map"
+            },
+            {
+              "image": "/media/kq-sip.jpg",
+              "title": "Sip Away",
+              "caption": "Souvenir cup flyer",
+              "alt": "Kids Quest souvenir cup flyer"
+            },
+            {
+              "image": "/media/kq-players-club.jpg",
+              "title": "Players Club",
+              "caption": "Member discount flyer",
+              "alt": "Cyber Quest Players Club discount flyer"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "",
+          "layout": "full",
+          "outline": false,
+          "tile_title": "",
+          "tile_text": "",
+          "images": [
+            {
+              "image": "/media/kq-standards.jpg",
+              "title": "Company standards",
+              "caption": "Four-poster set",
+              "alt": "Four framed Kids Quest posters covering values, mission and service standards"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

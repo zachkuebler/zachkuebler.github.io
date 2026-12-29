@@ -1,0 +1,124 @@
+media:
+  input: media
+  output: /media
+  rename: safe
+  extensions: [jpg, jpeg, png, webp, gif, mp4]
+components:
+  picture:
+    type: object
+    fields:
+      - { name: image, label: Image, type: image, required: true, options: { extensions: [jpg, jpeg, png, webp, gif], maxsize: 20MB } }
+      - { name: title, label: Title (bold line under the image), type: string }
+      - { name: caption, label: Caption (smaller line), type: string }
+      - { name: alt, label: Description for screen readers, type: string, description: One short line saying what the image shows. }
+content:
+  - name: site
+    label: Portfolio
+    type: file
+    path: content/site.json
+    fields:
+      - name: sections
+        label: Sections
+        description: Drag to reorder. The menu at the top of the site follows this order.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+        fields:
+          - { name: title, label: Section title, type: string, required: true }
+          - { name: menu, label: Menu name, type: string, description: Short name for the menu. Leave empty to use the title. }
+          - { name: role, label: Role line, type: string, description: "For example: Owner and content designer, 2025 to present" }
+          - { name: intro, label: Intro, type: text }
+          - { name: dark, label: Dark background, type: boolean, default: false }
+          - { name: hidden, label: Hide this section, type: boolean, default: false, description: Keeps it here but takes it off the site. }
+          - name: stats
+            label: Yellow stats bar
+            description: Leave empty for no bar. Three looks best.
+            type: object
+            list: { max: 4, collapsible: { collapsed: true, summary: "{number} {label}" } }
+            fields:
+              - { name: number, label: Number, type: string }
+              - { name: label, label: Label, type: string }
+          - name: blocks
+            label: Content
+            type: block
+            blockKey: type
+            list: { collapsible: { collapsed: true, summary: "{index}. {heading}" } }
+            blocks:
+              - name: gallery
+                label: Image gallery
+                fields:
+                  - { name: heading, label: Heading (optional), type: string }
+                  - name: layout
+                    label: Layout
+                    type: select
+                    default: grid3
+                    options:
+                      values:
+                        - { value: grid4, label: 4 across (squares) }
+                        - { value: grid3, label: 3 across }
+                        - { value: grid2, label: 2 across }
+                        - { value: strip, label: "5 across, swipe on phones" }
+                        - { value: collage, label: Collage (mixed sizes) }
+                        - { value: row, label: "One row, same height (up to 4 images)" }
+                        - { value: flyers, label: "3 across, full width on phones" }
+                        - { value: full, label: One big image }
+                  - name: images
+                    label: Images
+                    component: picture
+                    list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                  - { name: outline, label: Thin outline (for white images), type: boolean, default: false }
+                  - { name: tile_title, label: Yellow tile title (optional), type: string, description: Adds a yellow square before the first image. }
+                  - { name: tile_text, label: Yellow tile text, type: text }
+              - name: feature
+                label: Text beside images
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: text, label: Text, type: text }
+                  - { name: note, label: Small grey note (optional), type: text }
+                  - name: image_side
+                    label: Image side
+                    type: select
+                    default: right
+                    options: { values: [{ value: right, label: Right }, { value: left, label: Left }] }
+                  - name: images
+                    label: Images (one or two)
+                    component: picture
+                    list: { max: 2, collapsible: { collapsed: true, summary: "{index}. {title}" } }
+              - name: video
+                label: Video
+                fields:
+                  - { name: heading, label: Heading (optional), type: string }
+                  - name: layout
+                    label: Layout
+                    type: select
+                    default: flyers
+                    options: { values: [{ value: flyers, label: 3 across (vertical reels) }, { value: grid2, label: 2 across }, { value: full, label: One big video }] }
+                  - name: videos
+                    label: Videos
+                    description: Use a YouTube link or upload an MP4 under 20 MB.
+                    type: object
+                    list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                    fields:
+                      - { name: youtube, label: YouTube link, type: string }
+                      - { name: file, label: Or upload an MP4, type: file, options: { extensions: [mp4], maxsize: 20MB } }
+                      - { name: cover, label: Cover image for an MP4 (optional), type: image, options: { extensions: [jpg, jpeg, png, webp] } }
+                      - { name: title, label: Title, type: string }
+                      - { name: caption, label: Caption, type: string }
+              - name: text
+                label: Text only
+                fields:
+                  - { name: heading, label: Heading (optional), type: string }
+                  - { name: text, label: Text, type: text }
+      - { name: name, label: Your name, type: string, required: true }
+      - { name: job_title, label: Job title, type: string }
+      - { name: tagline, label: Line under your name, type: text }
+      - { name: description, label: Description for Google and link previews, type: text }
+      - { name: share_image, label: Link preview image, type: image }
+      - { name: contact_heading, label: Contact heading, type: string }
+      - { name: email, label: Email, type: string }
+      - name: links
+        label: Contact links
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{label}" } }
+        fields:
+          - { name: label, label: Name, type: string }
+          - { name: url, label: Link (starts with https), type: string }
